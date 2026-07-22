@@ -1,0 +1,4 @@
+interface:
+  display_name: "提示词设计"
+  short_description: "将模糊任务转成清晰精简、带边界与验收标准的中文提示词"
+  default_prompt: "使用 $prompts 为我的任务写一条可直接复制的中文提示词。"
