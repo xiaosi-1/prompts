@@ -1,0 +1,4 @@
+interface:
+  display_name: "浙江美术联考评画"
+  short_description: "评价浙江联考素描、色彩与速写，对照同题高分卷定位问题并提供改进建议"
+  default_prompt: "请用 $zhejiang-art-critique 点评这幅浙江美术联考作品，沿用本次同题高分参考卷，指出具体问题并给出修改顺序和练习建议。"
